@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="390" viewBox="0 0 500 390" fill="none">
+  <defs>
+    <linearGradient id="upper" x1="237" y1="195" x2="72" y2="37" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7C7FF" stop-opacity=".76"/>
+      <stop offset=".3" stop-color="#7C5CFF" stop-opacity=".59"/>
+      <stop offset=".65" stop-color="#292053" stop-opacity=".69"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity=".17"/>
+    </linearGradient>
+    <linearGradient id="lower" x1="244" y1="207" x2="98" y2="322" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9C6FF" stop-opacity=".67"/>
+      <stop offset=".4" stop-color="#7C5CFF" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#1E1B3A" stop-opacity=".66"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="78" y1="36" x2="246" y2="276" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3EBFF"/><stop offset=".45" stop-color="#B9A1FF"/><stop offset="1" stop-color="#8B6BFF"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="7"/><feComponentTransfer><feFuncA type="linear" slope="1.4"/></feComponentTransfer>
+    </filter>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%"><feGaussianBlur stdDeviation="2.4"/></filter>
+    <g id="wing">
+      <path d="M247 192C212 112 139 40 56 28C28 25 25 43 40 72C56 102 37 121 51 149C67 180 104 197 141 201C97 198 69 212 63 245C57 275 81 303 115 318C138 328 165 331 175 350C185 336 182 320 198 306C224 283 243 243 247 192Z" fill="#A78BFA" opacity=".35" filter="url(#glow)"/>
+      <path d="M246 193C211 110 139 40 56 28C28 25 25 43 40 72C56 102 37 121 51 149C67 180 104 197 141 201C175 205 210 200 246 193Z" fill="url(#upper)" stroke="url(#edge)" stroke-width="1.8"/>
+      <path d="M244 195C201 201 171 207 141 201C97 198 69 212 63 245C57 275 81 303 115 318C138 328 165 331 175 350C185 336 182 320 198 306C224 283 243 243 244 195Z" fill="url(#lower)" stroke="url(#edge)" stroke-width="1.8"/>
+      <g stroke="#DDCDFF" stroke-opacity=".68" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M243 193C185 124 120 74 52 41M241 193C181 155 108 122 42 100M240 191C179 181 111 164 54 145M241 195C199 201 159 203 136 202"/>
+        <path d="M200 141C175 105 170 77 161 65M163 107C131 88 90 91 56 78M183 157C151 135 117 141 86 166M120 144C88 126 78 109 70 95M143 183C113 178 91 177 76 176"/>
+        <path d="M243 197C191 212 128 222 69 244M243 199C197 235 146 274 82 291M243 202C223 255 198 288 176 343M240 200C217 214 195 237 177 263C158 292 131 310 114 317"/>
+        <path d="M187 219C164 209 141 209 118 209M162 249C130 246 100 255 68 268M187 275C173 281 155 280 138 279M210 258C204 276 208 286 199 304M132 273C117 278 108 286 104 303"/>
+      </g>
+      <path d="M43 40C106 42 176 102 216 157C177 112 108 74 49 63C58 82 62 100 59 120C88 165 176 191 235 194C165 198 97 184 68 154C47 133 51 113 46 95C41 75 29 54 43 40Z" fill="#B69BFF" opacity=".1"/>
+      <path d="M73 253C86 219 143 210 222 204C157 222 101 254 91 288C111 311 148 311 167 330C150 321 129 320 113 313C83 302 68 280 73 253Z" fill="#C0A7FF" opacity=".12"/>
+      <g fill="#F1E6FF">
+        <circle cx="58" cy="42" r="1.8"/><circle cx="78" cy="49" r="1.1"/><circle cx="98" cy="57" r="1.3"/><circle cx="123" cy="73" r="1.2"/>
+        <circle cx="147" cy="90" r="1.6"/><circle cx="166" cy="111" r="1.1"/><circle cx="55" cy="144" r="1.5"/><circle cx="70" cy="163" r="1"/>
+        <circle cx="90" cy="181" r="1.4"/><circle cx="76" cy="239" r="1.6"/><circle cx="71" cy="258" r="1"/><circle cx="82" cy="281" r="1.5"/>
+        <circle cx="102" cy="300" r="1.4"/><circle cx="126" cy="312" r="1.1"/><circle cx="175" cy="339" r="1.6"/>
+      </g>
+    </g>
+  </defs>
+  <g transform="rotate(-9 250 195)">
+    <use href="#wing"/>
+    <use href="#wing" transform="translate(500 0) scale(-1 1)"/>
+    <path d="M250 166C243 149 231 138 219 135M250 166C257 149 269 138 281 135M250 172C245 195 246 222 250 245C254 222 255 195 250 172Z" stroke="#CAB4FF" stroke-width="4" stroke-linecap="round" filter="url(#soft)"/>
+    <path d="M250 166C243 149 231 138 219 135M250 166C257 149 269 138 281 135" stroke="#F1E6FF" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M250 170C245 188 246 222 250 245C254 222 255 188 250 170Z" fill="#EDE2FF"/>
+    <circle cx="250" cy="168" r="3" fill="#F7F1FF"/>
+  </g>
+</svg>
